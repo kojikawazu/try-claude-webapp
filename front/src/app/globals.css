@@ -1,0 +1,66 @@
+@import "tailwindcss";
+
+:root {
+  --background: #F5F0E6;
+  --foreground: #2C1810;
+
+  /* Book Theme Colors */
+  --book-brown: #8B4513;
+  --book-walnut: #5D4037;
+  --book-paper: #F5F0E6;
+  --book-cream: #FDF8F0;
+  --book-parchment: #E8DCC8;
+  --book-ink: #2C1810;
+  --book-sepia: #4A3728;
+  --book-faded: #8B7355;
+  --book-gold: #C9A227;
+  --book-burgundy: #722F37;
+  --book-forest: #2D5A27;
+}
+
+@theme inline {
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --color-book-brown: var(--book-brown);
+  --color-book-walnut: var(--book-walnut);
+  --color-book-paper: var(--book-paper);
+  --color-book-cream: var(--book-cream);
+  --color-book-parchment: var(--book-parchment);
+  --color-book-ink: var(--book-ink);
+  --color-book-sepia: var(--book-sepia);
+  --color-book-faded: var(--book-faded);
+  --color-book-gold: var(--book-gold);
+  --color-book-burgundy: var(--book-burgundy);
+  --color-book-forest: var(--book-forest);
+  --font-sans: var(--font-geist-sans);
+  --font-mono: var(--font-geist-mono);
+}
+
+body {
+  background: var(--background);
+  color: var(--foreground);
+  font-family: "Hiragino Kaku Gothic ProN", "Noto Sans JP", Arial, sans-serif;
+}
+
+/* Serif font for headings */
+h1, h2, h3 {
+  font-family: Georgia, "Yu Mincho", "游明朝", serif;
+}
+
+/* Custom scrollbar */
+::-webkit-scrollbar {
+  width: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: var(--book-parchment);
+}
+
+::-webkit-scrollbar-thumb {
+  background: var(--book-brown);
+  border-radius: 4px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: var(--book-walnut);
+}
